@@ -1,6 +1,6 @@
 cask "facets-access" do
-  version "0.1.0"
-  sha256 "e79dbed2709b9864ad7d7b4a8c6e92a74839f047b2be1c68cb09ee244aa7bc81"
+  version "0.1.1"
+  sha256 "dde6541e5ede700f930de125ce25073c55fce2c26c7e8956a49e2c8591f8897d"
 
   url "https://github.com/Facets-cloud/facets-access-releases/releases/download/v#{version}/Facets-Access-#{version}.zip"
   name "Facets Access"
