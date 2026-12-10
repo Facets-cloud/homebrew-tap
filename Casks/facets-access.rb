@@ -1,6 +1,6 @@
 cask "facets-access" do
-  version "0.1.1"
-  sha256 "dde6541e5ede700f930de125ce25073c55fce2c26c7e8956a49e2c8591f8897d"
+  version "0.1.2"
+  sha256 "eba03a00d332eda1cb601d5c21bf43e84e7331e4f4a7fa0ce0d70dfff5007678"
 
   url "https://github.com/Facets-cloud/facets-access-releases/releases/download/v#{version}/Facets-Access-#{version}.zip"
   name "Facets Access"
@@ -28,6 +28,7 @@ cask "facets-access" do
             delete:    [
               "/Library/LaunchDaemons/cloud.facets.access.daemon.plist",
               "/Library/PrivilegedHelperTools/facets-accessd",
+              "/var/db/facets-access",
               "/var/log/facets-accessd.log",
               "/var/run/facets-access.sock",
             ]
@@ -36,7 +37,7 @@ cask "facets-access" do
 
   caveats <<~EOS
     Open Facets Access from Applications, then choose "Add this Mac…" in its menu-bar menu.
-    The device key stays in your login Keychain ("Facets Access WireGuard key"). Remove it with
-    "Remove from this Mac…" in the app before uninstalling, or delete it in Keychain Access.
+    This Mac's VPN key is kept by the root helper (/var/db/facets-access, root only); uninstalling
+    deletes it. From 0.1.1, the first Connect moves the key out of your login Keychain.
   EOS
 end
