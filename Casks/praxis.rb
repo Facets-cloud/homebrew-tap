@@ -6,28 +6,28 @@ cask "praxis" do
     end
   end
 
-  version "2.9.1"
+  version "2.9.2"
 
   on_macos do
     on_arm do
-      sha256 "38798460c9730103df097f59f183028707f25e21c18b56a096c9adcc0f36d694"
+      sha256 "33912c870420fab1b54bce1c88a3b4338049472b8deafb4e83e952a44db9732f"
       url "https://github.com/Facets-cloud/praxis-cli/releases/download/v#{version}/praxis_darwin_arm64"
       binary "praxis_darwin_arm64", target: "praxis"
     end
     on_intel do
-      sha256 "101ecfae5067be5e349d4b6498ea2d3b66591e447e493f8feaf33f6bd7bd6dff"
+      sha256 "015b5d0ab21465f4967c48977327c7018c0eda2547ecd624fb8009fcda7a8d46"
       url "https://github.com/Facets-cloud/praxis-cli/releases/download/v#{version}/praxis_darwin_amd64"
       binary "praxis_darwin_amd64", target: "praxis"
     end
   end
   on_linux do
     on_arm do
-      sha256 "84c1a567c5e6ebac8b15752de879e445ccea4a8a461ff437b08979667bdd254f"
+      sha256 "ef3b2454f2104e96d0ff650a910f6c531e161214470e0efa52d56386d3d58065"
       url "https://github.com/Facets-cloud/praxis-cli/releases/download/v#{version}/praxis_linux_arm64"
       binary "praxis_linux_arm64", target: "praxis"
     end
     on_intel do
-      sha256 "676c6ef44d7306f39e39db35c7b3bbe63316621c45ea7f2351a71ecfcdccb417"
+      sha256 "2528ab062cfdd4a7bfb265a1e598d9977d0e52f39eac2362bf4d7f18c2af2367"
       url "https://github.com/Facets-cloud/praxis-cli/releases/download/v#{version}/praxis_linux_amd64"
       binary "praxis_linux_amd64", target: "praxis"
     end
